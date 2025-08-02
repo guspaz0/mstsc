@@ -1,0 +1,24 @@
+{
+	"name": "mstsc.js",
+	"author": "Sylvain Peyrefitte",
+	"version": "0.2.4",
+	"description": "A Remote Desktop Protocol Client written in javascript",
+	"license": "AGPL v3.0",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/citronneur/mstsc.js"
+	},
+	"main": "server.js",
+	"dependencies": {
+		"dotenv": "^16.0.1",
+		"express": "^4.16.2",
+		"socket.io": "^3.1.0",
+		"node-forge": "^1.0.0"
+	},
+	"scripts": {
+		"start": "node server.js"
+	},
+	"cozy-permissions": {},
+	"cozy-displayName": "Mstsc.js",
+	"icon-path": "client/img/mstsc.js.svg"
+}

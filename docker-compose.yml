@@ -1,0 +1,11 @@
+services:
+  mstsc_js:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mstsc_nlm
+    # volumes:
+    #   - .:/usr/src/app
+    ports:
+      - "9250:9250"
+    command: node server.js
